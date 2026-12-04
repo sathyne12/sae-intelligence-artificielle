@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - L'Esprit Artificiel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo-iut.png" alt="IUT Logo">
+                </div>
+                <h1 class="header-title">L'Esprit Artificiel</h1>
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="sponsors.html">Partenaires</a></li>
+                        <li><a href="cv.html">Conférenciers</a></li>
+                        <li><a href="acces.html">Accès</a></li>
+                        <li><a href="inscription.html" class="btn-primary">S'inscrire</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Contactez-nous</h2>
+                <p>Notre équipe est à votre écoute</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Informations de contact</h3>
+                        <div class="contact-item">
+                            <h4>Email</h4>
+                            <p><a href="mailto:contact@espritartificiel.fr">contact@espritartificiel.fr</a></p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Téléphone</h4>
+                            <p>+33 6 23 45 17 89</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Adresse</h4>
+                            <p>IUT du Littoral Côte d'Opale<br>
+                            19 rue Louis David<br>
+                            62100 Calais<br>
+                            France</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Horaires</h4>
+                            <p>Lundi - Vendredi: 9h00 - 17h00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h3>Envoyez-nous un message</h3>
+                        
+                        <div id="contact-success" class="alert alert-success" style="display: none;">
+                            <p>Votre message a été envoyé avec succès. Nous vous répondrons dans les plus brefs délais.</p>
+                        </div>
+
+                        <form id="contact-form" action="php/contact.php" method="POST" class="form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nom">Nom <span class="required">*</span></label>
+                                    <input type="text" id="nom" name="nom" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="prenom">Prénom <span class="required">*</span></label>
+                                    <input type="text" id="prenom" name="prenom" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Adresse email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sujet">Sujet <span class="required">*</span></label>
+                                <input type="text" id="sujet" name="sujet" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>L'Esprit Artificiel</h4>
+                    <p>Conférence Intelligence Artificielle</p>
+                    <p>IUT Université de Technologie</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="sponsors.html">Partenaires</a></li>
+                        <li><a href="cv.html">Conférenciers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="acces.html">Accès</a></li>
+                        <li><a href="inscription.html">Inscription</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@espritartificiel.fr</p>
+                    <p>Tél: +33 6 23 45 17 89</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 L'Esprit Artificiel - IUT Université de Technologie. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

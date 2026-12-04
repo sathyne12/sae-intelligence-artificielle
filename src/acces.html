@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informations pratiques - L'Esprit Artificiel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Added Leaflet CSS for interactive map -->
+    <style>
+        .map-container {
+            margin: 40px 0;
+        }
+        .map-container h2 {
+            margin-bottom: 10px;
+        }
+        .map-container iframe {
+            width: 100%;
+            max-width: 1200px;
+            height: 450px;
+            border: 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo-iut.png" alt="IUT Logo">
+                </div>
+                <h1 class="header-title">L'Esprit Artificiel</h1>
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="sponsors.html">Partenaires</a></li>
+                        <li><a href="cv.html">Conférenciers</a></li>
+                        <li><a href="acces.html">Accès</a></li>
+                        <li><a href="inscription.html" class="btn-primary">S'inscrire</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Informations pratiques</h2>
+                <p>Tous les moyens d'accès à l'IUT du Littoral Côte d'Opale</p>
+            </div>
+        </section>
+
+        <section class="acces-section">
+            <div class="container">
+                <div class="acces-grid">
+                    <div class="acces-card">
+                        <div class="acces-icon">🚗</div>
+                        <h3>En voiture</h3>
+                        <p><strong>Adresse GPS:</strong><br>
+                        IUT du Littoral Côte d'Opale<br>
+                        19 rue Louis David, 62100 Calais</p>
+                        <p><strong>Depuis l'autoroute A16:</strong><br>
+                        Sortie 46 - Direction Calais Centre<br>
+                        Suivre les panneaux IUT</p>
+                        <p><strong>Parkings disponibles:</strong> Voir plan ci-dessous</p>
+                    </div>
+
+                    <div class="acces-card">
+                        <div class="acces-icon">🚆</div>
+                        <h3>En train</h3>
+                        <p><strong>Gare la plus proche:</strong><br>
+                        Gare de Calais-Ville</p>
+                        <p><strong>Depuis la gare:</strong><br>
+                        Bus ligne 1 - Arrêt "IUT"<br>
+                        Durée: 10 minutes<br>
+                        Ou taxi (5 minutes)</p>
+                        <p><strong>Depuis Paris:</strong><br>
+                        TGV via Lille - 2h30<br>
+                        Depuis Lille: TER - 1h15</p>
+                    </div>
+
+                    <div class="acces-card">
+                        <div class="acces-icon">🚌</div>
+                        <h3>En bus</h3>
+                        <p><strong>Lignes de bus:</strong></p>
+                        <ul>
+                            <li>Ligne 1: Arrêt "IUT"</li>
+                        </ul>
+                        <p><strong>Horaires:</strong><br>
+                        Consultez <a href="https://www.sitac-calais-opale-bus.fr/horaires.php" target="_blank">le site du réseau de transport</a></p>
+                    </div>
+
+                    <!-- Removed "A pied" section as requested -->
+                </div>
+
+                <!-- Added interactive map section -->
+                <div class="map-container">
+                    <h2>Localisation de l'IUT du Littoral Côte d'Opale</h2>
+                    <p>19 rue Louis David, 62100 Calais</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2513.5939645786384!2d1.8823942470519834!3d50.94972171319234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47dc4086a1904405%3A0x7e0ccba33a6e4940!2sIUT%20du%20Littoral%20C%C3%B4te%20d&#39;Opale!5e0!3m2!1sfr!2sfr!4v1765802989465!5m2!1sfr!2sfr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="parking-section">
+                    <h2>Plan des parkings</h2>
+                    <div class="parking-info">
+                        <div class="parking-item">
+                            <h4>Parking P1 - Principal</h4>
+                            <p>100 places - Gratuit - A 5 mètres de l'entrée</p>
+                        </div>
+                        <div class="parking-item">
+                            <h4>Parking P2 - Secondaire</h4>
+                            <p>15 places - Gratuit - En face de l'entrée</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="practical-info">
+                    <h2>Informations pratiques</h2>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h4>Accueil</h4>
+                            <p>L'accueil des participants se fera à partir de 8h30 le jour de la conférence.</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Accessibilité</h4>
+                            <p>Tous les locaux sont accessibles PMR. Merci de nous signaler vos besoins spécifiques lors de l'inscription.</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Restauration</h4>
+                            <p>Un espace restauration sera disponible sur place. Cafétéria et restaurants à proximité.</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Wi-Fi</h4>
+                            <p>Accès Wi-Fi gratuit disponible sur tout le campus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>L'Esprit Artificiel</h4>
+                    <p>Conférence Intelligence Artificielle</p>
+                    <p>IUT de Calais</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="sponsors.html">Partenaires</a></li>
+                        <li><a href="cv.html">Conférenciers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="acces.html">Accès</a></li>
+                        <li><a href="inscription.html">Inscription</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <!-- Updated contact info with correct phone number -->
+                    <p>Email: contact@espritartificiel.fr</p>
+                    <p>Tél: +33 6 23 45 17 89</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 L'Esprit Artificiel - IUT de Calais. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

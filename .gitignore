@@ -1,0 +1,7 @@
+# Fichier de configuration contenant les identifiants réels
+**/config.php
+
+# Fichiers temporaires et système
+.DS_Store
+Thumbs.db
+.vscode/

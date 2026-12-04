@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - L'Esprit Artificiel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo-iut.png" alt="IUT Logo">
+                </div>
+                <h1 class="header-title">L'Esprit Artificiel</h1>
+                <nav class="nav">
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="sponsors.html">Partenaires</a></li>
+                        <li><a href="cv.html">Conférenciers</a></li>
+                        <li><a href="acces.html">Accès</a></li>
+                        <li><a href="inscription.html" class="btn-primary">S'inscrire</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h2>Inscription à la conférence</h2>
+                <p>Inscription gratuite et obligatoire - Places limitées</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+    <div class="container">
+        <div class="form-container">
+            <div id="success-message" class="alert alert-success" style="display: none;">
+                <h3>Inscription confirmée !</h3>
+                <p>Merci pour votre inscription. Vous recevrez un email de confirmation à l'adresse indiquée.</p>
+            </div>
+
+            <form id="inscription-form" action="php/inscription.php" method="POST" class="form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nom">Nom <span class="required">*</span></label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="prenom">Prénom <span class="required">*</span></label>
+                        <input type="text" id="prenom" name="prenom" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email ou numéro de téléphone <span class="required">*</span></label>
+                    <input type="text" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="entreprise">Nom de l'entreprise / organisation <span class="required">*</span></label>
+                    <input type="text" id="entreprise" name="entreprise">
+                </div>
+
+                <div class="form-group">
+                    <label for="fonction">Fonction professionnelle <span class="required">*</span></label>
+                    <input type="text" id="fonction" name="fonction">
+                </div>
+
+                <div class="form-group">
+                    <label for="sujet">Sujet de conférence souhaité <span class="required">*</span></label>
+                    <div class="select-wrapper">
+                        <select id="sujet" name="sujet" required>
+                            <option value="">Sélectionnez un sujet</option>
+                            <option value="1">1. Comprendre l'IA prédictive : comment les machines apprennent à anticiper ?</option>
+                            <option value="2">2. IA générative : comment une machine peut-elle créer du texte, des images ou de la musique ?</option>
+                            <option value="3">3. IA et vérité : comment éviter les hallucinations et les erreurs ?</option>
+                            <option value="4">4. Les impacts de l'IA sur la société : entre opportunités et inquiétudes</option>
+                            <option value="5">5. L'IA dans la vie quotidienne : ce que vous utilisez déjà sans le savoir</option>
+                            <option value="6">6. Création artistique : la collaboration humain–IA</option>
+                            <option value="7">7. IA éthique : comment créer des machines responsables ?</option>
+                            <option value="8">8. Le futur de l'IA : quelles évolutions dans 5 à 10 ans ?</option>
+                            <option value="9">9. Comment fonctionne un modèle d'IA ? Explication simple et intuitive</option>
+                            <option value="10">10. Construire une IA : de la donnée au modèle déployé</option>
+                            <option value="11">11. Deepfakes, fausses informations et cybersécurité</option>
+                            <option value="12">12. IA et écologie : quel est le vrai coût environnemental ?</option>
+                            <option value="13">13. L'IA expliquée aux enfants (ou aux non-technophiles)</option>
+                            <option value="14">14. Le rôle de l'humain dans un monde rempli d'IA</option>
+                            <option value="15">15. Les coulisses de l'IA générative : du texte au multimodal</option>
+                            <option value="autre">Autre (précisez ci-dessous)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group" id="autre-sujet-group" style="display: none;">
+                    <label for="autre_sujet">Proposez votre sujet de conférence</label>
+                    <textarea id="autre_sujet" name="autre_sujet" rows="4" placeholder="Décrivez le sujet qui vous intéresserait..."></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="accord_contact" name="accord_contact" value="1" required>
+                        <span>J'accepte d'être recontacté(e) concernant cette conférence</span>
+                    </label>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="rgpd" name="rgpd" value="1" required>
+                        <span>J'accepte que mes données personnelles soient traitées conformément au RGPD <span class="required">*</span></span>
+                    </label>
+                    <p class="form-help">Vos données ne seront utilisées que dans le cadre de cette conférence et ne seront jamais transmises à des tiers.</p>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Confirmer mon inscription</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>L'Esprit Artificiel</h4>
+                    <p>Conférence Intelligence Artificielle</p>
+                    <p>IUT Université de Technologie</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="programme.html">Programme</a></li>
+                        <li><a href="equipe.html">Équipe</a></li>
+                        <li><a href="sponsors.html">Partenaires</a></li>
+                        <li><a href="cv.html">Conférenciers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="acces.html">Accès</a></li>
+                        <li><a href="inscription.html">Inscription</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@espritartificiel.fr</p>
+                    <p>Tél: +33 6 23 45 17 89</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 L'Esprit Artificiel - IUT Université de Technologie. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/inscription.js"></script>
+</body>
+</html>
